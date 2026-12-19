@@ -1,0 +1,27 @@
+# Build and runtime output
+work/
+build/
+data/
+**/data/
+05_程序代码/可执行程序/
+01_课程资料/
+02_参考规则/
+03_设计文档/
+04_实训报告/
+05_程序代码/README.md
+*.doc
+*.docx
+*.pptx
+*.pdf
+*.o
+*.exe.bak
+*.tmp
+*.bak
+*.log
+
+# IDE and operating-system files
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
